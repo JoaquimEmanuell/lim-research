@@ -1,0 +1,5 @@
+column,error_reduction_rate_pct,error_default,error_treatment
+processed_attributes,6.707734428473648,1461,1363
+processed_class,75.24193548387098,1240,307
+processed_filter_attributes,4.519774011299435,885,845
+processed_intent,51.85185185185185,108,52

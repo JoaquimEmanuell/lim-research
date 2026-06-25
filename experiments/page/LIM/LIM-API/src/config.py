@@ -1,0 +1,3 @@
+import os
+
+COMPREHENSION_SERVICE_URL = os.environ.get("COMPREHENSION_SERVICE_URL")
